@@ -1,0 +1,499 @@
+BACKUP ~XiuDao/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v3.21~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~XiuDao/tra/schinese/gamexdz.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~XiuDao/lib/fl#add_kit_ee.tpa~
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~XiuDao~
+
+//宗派可用武器(clasweap.2da)
+~XiuDao 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~XiuDao 0 0 0 0 0 0 0 0 1 1 1 0 1 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+
+//宗派属性要求(abclasrq.2da)
+~XiuDao 15 15 15 15 15 15~
+
+//宗派属性修正(abclsmod.2da)
+~XiuDao 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~XiuDao 15 15 15 15 15 15~
+
+//宗派转职要求2(abdcscrq.2da)
+~XiuDao 15 15 15 15 15 15~
+
+//宗派可选阵营(alignmnt.2da)
+~XiuDao 1 1 1 1 1 1 0 0 0~
+
+//宗派可转职业(dualclas.2da)
+~XiuDao 0 0 0 0 0 0~
+
+//特殊能力2da位置(clabdrd)
+~XiuDao\2da\clabdao.2DA~
+
+//适用种族(k_d_h)
+~K_T_H K_T_E K_T_HE~
+
+//禁用物品及职业类型(kitlist)
+~0x00040000 4~
+
+//高等级能力2DA文件名称(ludrd)
+~dao~
+
+//TOB初始装备
+~*  *  *  BAG29 BAG02 BAG03 BAG04 BAG05 BAG06 BOW19 BRAC06* BOOT01 AMUL21 BRAC15 BELT10 * * * POTN52,5* STAF20~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = XiuDao END
+END
+
+
+
+//1-6级道术//
+COPY ~XiuDao/spells/spin#01d.spl~      ~override/spin#01d.spl~
+SAY NAME1 @60011
+
+COPY ~XiuDao/spells/spin#02d.spl~      ~override/spin#02d.spl~
+SAY NAME1 @60012
+
+COPY ~XiuDao/spells/spin#03d.spl~      ~override/spin#03d.spl~
+SAY NAME1 @60013
+
+COPY ~XiuDao/spells/spin#04d.spl~      ~override/spin#04d.spl~
+SAY NAME1 @60014
+
+COPY ~XiuDao/spells/spin#05d.spl~      ~override/spin#05d.spl~
+SAY NAME1 @60015
+SAY UNIDENTIFIED_DESC @60025
+
+COPY ~XiuDao/spells/spin#06d.spl~      ~override/spin#06d.spl~
+SAY NAME1 @60016
+SAY UNIDENTIFIED_DESC @60026
+
+
+//被动//
+COPY ~XiuDao/spells/daob1.spl~      ~override/daob1.spl~
+
+
+//日常技能//
+COPY ~XiuDao/spells/spin#da1.spl~      ~override/spin#da1.spl~
+SAY NAME1 @60001
+SAY UNIDENTIFIED_DESC @60002
+
+COPY ~XiuDao/spells/spin#da2.spl~      ~override/spin#da2.spl~
+SAY NAME1 @60003
+SAY UNIDENTIFIED_DESC @60004
+
+COPY ~XiuDao/spells/daom2a.spl~      ~override/daom2a.spl~
+
+COPY ~XiuDao/spells/daom2b.spl~      ~override/daom2b.spl~
+SAY UNIDENTIFIED_DESC @60006
+
+COPY ~XiuDao/spells/daom2c.spl~      ~override/daom2c.spl~
+SAY NAME1 @60005
+
+COPY ~XiuDao/spells/spin#da3.spl~      ~override/spin#da3.spl~
+SAY NAME1 @60007
+SAY UNIDENTIFIED_DESC @60008
+
+COPY ~XiuDao/spells/spin#da4.spl~      ~override/spin#da4.spl~
+SAY NAME1 @62020
+SAY UNIDENTIFIED_DESC @62021
+
+COPY ~XiuDao/spells/spin#da5.spl~      ~override/spin#da5.spl~
+SAY NAME1 @60009
+SAY UNIDENTIFIED_DESC @60010
+
+
+//1级道术列表//
+COPY ~XiuDao/spells/ds101.spl~      ~override/ds101.spl~
+SAY NAME1 @60101
+SAY UNIDENTIFIED_DESC @61101
+
+COPY ~XiuDao/spells/ds101a.spl~      ~override/ds101a.spl~
+
+COPY ~XiuDao/spells/ds102.spl~      ~override/ds102.spl~
+SAY NAME1 @60102
+SAY UNIDENTIFIED_DESC @61102
+
+COPY ~XiuDao/spells/ds103.spl~      ~override/ds103.spl~
+SAY NAME1 @60103
+SAY UNIDENTIFIED_DESC @61103
+
+COPY ~XiuDao/spells/ds104.spl~      ~override/ds104.spl~
+SAY NAME1 @60104
+SAY UNIDENTIFIED_DESC @61104
+
+COPY ~XiuDao/spells/ds105.spl~      ~override/ds105.spl~
+SAY NAME1 @60105
+SAY UNIDENTIFIED_DESC @61105
+
+COPY ~XiuDao/spells/ds106.spl~      ~override/ds106.spl~
+SAY NAME1 @60106
+SAY UNIDENTIFIED_DESC @61106
+
+COPY ~XiuDao/spells/daore.spl~      ~override/daore.spl~
+SAY NAME1 @60000
+SAY UNIDENTIFIED_DESC @61000
+
+COPY ~XiuDao/spells/ds107.spl~      ~override/ds107.spl~
+SAY NAME1 @60107
+SAY UNIDENTIFIED_DESC @61107
+
+COPY ~XiuDao/spells/ds107a.spl~      ~override/ds107a.spl~
+
+COPY ~XiuDao/spells/ds107b.spl~      ~override/ds107b.spl~
+
+COPY ~XiuDao/spells/ds108.spl~      ~override/ds108.spl~
+SAY NAME1 @60108
+SAY UNIDENTIFIED_DESC @61108
+
+COPY ~XiuDao/spells/ds108a.spl~      ~override/ds108a.spl~
+
+COPY ~XiuDao/spells/ds108b.spl~      ~override/ds108b.spl~
+
+COPY ~XiuDao/spells/ds109.spl~      ~override/ds109.spl~
+SAY NAME1 @60109
+SAY UNIDENTIFIED_DESC @61109
+
+COPY ~XiuDao/spells/ds109a.spl~      ~override/ds109a.spl~
+
+COPY ~XiuDao/spells/ds109b.spl~      ~override/ds109b.spl~
+
+COPY ~XiuDao/spells/ds110.spl~      ~override/ds110.spl~
+SAY NAME1 @60110
+SAY UNIDENTIFIED_DESC @61110
+
+COPY ~XiuDao/spells/ds110a.spl~      ~override/ds110a.spl~
+
+COPY ~XiuDao/spells/ds110b.spl~      ~override/ds110b.spl~
+
+COPY ~XiuDao/spells/ds111.spl~      ~override/ds111.spl~
+SAY NAME1 @60111
+SAY UNIDENTIFIED_DESC @61111
+
+COPY ~XiuDao/spells/ds111a.spl~      ~override/ds111a.spl~
+
+COPY ~XiuDao/spells/ds111b.spl~      ~override/ds111b.spl~
+
+
+//2级道术列表//
+COPY ~XiuDao/spells/ds201.spl~      ~override/ds201.spl~
+SAY NAME1 @60201
+SAY UNIDENTIFIED_DESC @61201
+
+COPY ~XiuDao/spells/ds201a.spl~      ~override/ds201a.spl~
+
+COPY ~XiuDao/spells/ds202.spl~      ~override/ds202.spl~
+SAY NAME1 @60202
+SAY UNIDENTIFIED_DESC @61202
+
+COPY ~XiuDao/spells/ds203.spl~      ~override/ds203.spl~
+SAY NAME1 @60203
+SAY UNIDENTIFIED_DESC @61203
+
+COPY ~XiuDao/spells/ds204.spl~      ~override/ds204.spl~
+SAY NAME1 @60204
+SAY UNIDENTIFIED_DESC @61204
+
+COPY ~XiuDao/spells/ds205.spl~      ~override/ds205.spl~
+SAY NAME1 @60205
+SAY UNIDENTIFIED_DESC @61205
+
+COPY ~XiuDao/spells/ds206.spl~      ~override/ds206.spl~
+SAY NAME1 @60206
+SAY UNIDENTIFIED_DESC @61206
+
+COPY ~XiuDao/spells/ds206a.spl~      ~override/ds206a.spl~
+
+COPY ~XiuDao/spells/ds207.spl~      ~override/ds207.spl~
+SAY NAME1 @60207
+SAY UNIDENTIFIED_DESC @61207
+
+COPY ~XiuDao/spells/ds208.spl~      ~override/ds208.spl~
+SAY NAME1 @60208
+SAY UNIDENTIFIED_DESC @61208
+
+COPY ~XiuDao/spells/ds209.spl~      ~override/ds209.spl~
+SAY NAME1 @60209
+SAY UNIDENTIFIED_DESC @61209
+
+COPY ~XiuDao/spells/ds210.spl~      ~override/ds210.spl~
+SAY NAME1 @60210
+SAY UNIDENTIFIED_DESC @61210
+
+
+//3级道术列表//
+COPY ~XiuDao/spells/ds301.spl~      ~override/ds301.spl~
+SAY NAME1 @60301
+SAY UNIDENTIFIED_DESC @61301
+
+COPY ~XiuDao/spells/ds301a.spl~      ~override/ds301a.spl~
+
+COPY ~XiuDao/spells/ds302.spl~      ~override/ds302.spl~
+SAY NAME1 @60302
+SAY UNIDENTIFIED_DESC @61302
+
+COPY ~XiuDao/spells/ds303.spl~      ~override/ds303.spl~
+SAY NAME1 @60303
+SAY UNIDENTIFIED_DESC @61303
+
+COPY ~XiuDao/spells/ds303a.spl~      ~override/ds303a.spl~
+
+COPY ~XiuDao/spells/ds303b.spl~      ~override/ds303b.spl~
+
+COPY ~XiuDao/spells/ds304.spl~      ~override/ds304.spl~
+SAY NAME1 @60304
+SAY UNIDENTIFIED_DESC @61304
+
+COPY ~XiuDao/spells/ds305.spl~      ~override/ds305.spl~
+SAY NAME1 @60305
+SAY UNIDENTIFIED_DESC @61305
+
+COPY ~XiuDao/spells/ds306.spl~      ~override/ds306.spl~
+SAY NAME1 @60306
+SAY UNIDENTIFIED_DESC @61306
+
+COPY ~XiuDao/spells/ds307.spl~      ~override/ds307.spl~
+SAY NAME1 @60307
+SAY UNIDENTIFIED_DESC @61307
+
+COPY ~XiuDao/spells/ds308.spl~      ~override/ds308.spl~
+SAY NAME1 @60308
+SAY UNIDENTIFIED_DESC @61308
+
+COPY ~XiuDao/spells/ds308a.spl~      ~override/ds308a.spl~
+SAY NAME1 @62308
+SAY UNIDENTIFIED_DESC @63308
+
+COPY ~XiuDao/spells/ds308b.spl~      ~override/ds308b.spl~
+
+COPY ~XiuDao/spells/ds309.spl~      ~override/ds309.spl~
+SAY NAME1 @60309
+SAY UNIDENTIFIED_DESC @61309
+
+COPY ~XiuDao/spells/ds309a.spl~      ~override/ds309a.spl~
+SAY NAME1 @62309
+SAY UNIDENTIFIED_DESC @63309
+
+
+COPY ~XiuDao/spells/ds310.spl~      ~override/ds310.spl~
+SAY NAME1 @60310
+SAY UNIDENTIFIED_DESC @61310
+
+COPY ~XiuDao/spells/ds310a.spl~      ~override/ds310a.spl~
+
+
+//4级道术列表//
+COPY ~XiuDao/spells/ds401.spl~      ~override/ds401.spl~
+SAY NAME1 @60401
+SAY UNIDENTIFIED_DESC @61401
+
+COPY ~XiuDao/spells/ds401a.spl~      ~override/ds401a.spl~
+
+COPY ~XiuDao/spells/ds402.spl~      ~override/ds402.spl~
+SAY NAME1 @60402
+SAY UNIDENTIFIED_DESC @61402
+
+COPY ~XiuDao/spells/ds403.spl~      ~override/ds403.spl~
+SAY NAME1 @60403
+SAY UNIDENTIFIED_DESC @61403
+
+COPY ~XiuDao/spells/ds404.spl~      ~override/ds404.spl~
+SAY NAME1 @60404
+SAY UNIDENTIFIED_DESC @61404
+
+COPY ~XiuDao/spells/ds405.spl~      ~override/ds405.spl~
+SAY NAME1 @60405
+SAY UNIDENTIFIED_DESC @61405
+
+COPY ~XiuDao/spells/ds406.spl~      ~override/ds406.spl~
+SAY NAME1 @60406
+SAY UNIDENTIFIED_DESC @61406
+
+COPY ~XiuDao/spells/ds406a.spl~      ~override/ds406a.spl~
+SAY NAME1 @60406
+
+COPY ~XiuDao/spells/ds407.spl~      ~override/ds407.spl~
+SAY NAME1 @60407
+SAY UNIDENTIFIED_DESC @61407
+
+COPY ~XiuDao/spells/ds408.spl~      ~override/ds408.spl~
+SAY NAME1 @60408
+SAY UNIDENTIFIED_DESC @61408
+
+COPY ~XiuDao/spells/ds409.spl~      ~override/ds409.spl~
+SAY NAME1 @60409
+SAY UNIDENTIFIED_DESC @61409
+
+COPY ~XiuDao/spells/ds410.spl~      ~override/ds410.spl~
+SAY NAME1 @60410
+SAY UNIDENTIFIED_DESC @61410
+
+COPY ~XiuDao/spells/ds410a.spl~      ~override/ds410a.spl~
+
+
+//5级道术列表//
+COPY ~XiuDao/spells/ds501.spl~      ~override/ds501.spl~
+SAY NAME1 @60501
+SAY UNIDENTIFIED_DESC @61501
+
+COPY ~XiuDao/spells/ds502.spl~      ~override/ds502.spl~
+SAY NAME1 @60502
+SAY UNIDENTIFIED_DESC @61502
+
+COPY ~XiuDao/spells/ds503.spl~      ~override/ds503.spl~
+SAY NAME1 @60503
+SAY UNIDENTIFIED_DESC @61503
+
+COPY ~XiuDao/spells/ds503a.spl~      ~override/ds503a.spl~
+
+COPY ~XiuDao/spells/ds504.spl~      ~override/ds504.spl~
+SAY NAME1 @60504
+SAY UNIDENTIFIED_DESC @61504
+
+COPY ~XiuDao/spells/ds505.spl~      ~override/ds505.spl~
+SAY NAME1 @60505
+SAY UNIDENTIFIED_DESC @61505
+
+COPY ~XiuDao/spells/ds505a.spl~      ~override/ds505a.spl~
+SAY UNIDENTIFIED_DESC @61515
+
+COPY ~XiuDao/spells/ds505b.spl~      ~override/ds505b.spl~
+SAY NAME1 @60515
+
+COPY ~XiuDao/spells/ds506.spl~      ~override/ds506.spl~
+SAY NAME1 @60506
+SAY UNIDENTIFIED_DESC @61506
+
+COPY ~XiuDao/spells/ds506a.spl~      ~override/ds506a.spl~
+
+COPY ~XiuDao/spells/ds507.spl~      ~override/ds507.spl~
+SAY NAME1 @60507
+SAY UNIDENTIFIED_DESC @61507
+
+COPY ~XiuDao/spells/ds507a.spl~      ~override/ds507a.spl~
+
+
+//6级道术列表//
+COPY ~XiuDao/spells/ds601.spl~      ~override/ds601.spl~
+SAY NAME1 @60601
+SAY UNIDENTIFIED_DESC @61601
+
+COPY ~XiuDao/spells/ds601a.spl~      ~override/ds601a.spl~
+
+COPY ~XiuDao/spells/ds602.spl~      ~override/ds602.spl~
+SAY NAME1 @60602
+SAY UNIDENTIFIED_DESC @61602
+
+COPY ~XiuDao/spells/ds603.spl~      ~override/ds603.spl~
+SAY NAME1 @60603
+SAY UNIDENTIFIED_DESC @61603
+
+COPY ~XiuDao/spells/ds603a.spl~      ~override/ds603a.spl~
+
+COPY ~XiuDao/spells/ds604.spl~      ~override/ds604.spl~
+SAY NAME1 @60604
+SAY UNIDENTIFIED_DESC @61604
+
+COPY ~XiuDao/spells/ds605.spl~      ~override/ds605.spl~
+SAY NAME1 @60605
+SAY UNIDENTIFIED_DESC @61605
+
+COPY ~XiuDao/spells/ds605a.spl~      ~override/ds605a.spl~
+
+COPY ~XiuDao/spells/ds606.spl~      ~override/ds606.spl~
+SAY NAME1 @60606
+SAY UNIDENTIFIED_DESC @61606
+
+COPY ~XiuDao/spells/ds606a.spl~      ~override/ds606a.spl~
+
+COPY ~XiuDao/spells/ds607.spl~      ~override/ds607.spl~
+SAY NAME1 @60607
+SAY UNIDENTIFIED_DESC @61607
+
+COPY ~XiuDao/spells/ds607a.spl~      ~override/ds607a.spl~
+
+
+//高阶能力//
+COPY ~XiuDao/spells/daos90.spl~      ~override/daos90.spl~
+SAY NAME1 @60090
+SAY UNIDENTIFIED_DESC @60900
+
+COPY ~XiuDao/spells/daos91.spl~      ~override/daos91.spl~
+SAY NAME1 @60091
+SAY UNIDENTIFIED_DESC @60901
+
+COPY ~XiuDao/spells/daos92.spl~      ~override/daos92.spl~
+SAY NAME1 @60092
+SAY UNIDENTIFIED_DESC @60902
+
+COPY ~XiuDao/spells/daos93.spl~      ~override/daos93.spl~
+SAY NAME1 @60093
+SAY UNIDENTIFIED_DESC @60903
+
+COPY ~XiuDao/spells/daos93d.spl~      ~override/daos93d.spl~
+
+COPY ~XiuDao/spells/daos94.spl~      ~override/daos94.spl~
+SAY NAME1 @60094
+SAY UNIDENTIFIED_DESC @60904
+
+COPY ~XiuDao/spells/daos95.spl~      ~override/daos95.spl~
+SAY NAME1 @60095
+SAY UNIDENTIFIED_DESC @60905
+
+COPY ~XiuDao/spells/daos96.spl~      ~override/daos96.spl~
+SAY NAME1 @60096
+SAY UNIDENTIFIED_DESC @60906
+
+COPY ~XiuDao/spells/daos97.spl~      ~override/daos97.spl~
+SAY NAME1 @60097
+SAY UNIDENTIFIED_DESC @60907
+
+
+//2da表格 物品 效果写入//
+COPY ~XiuDao/2da~ ~override~
+
+COPY ~XiuDao/items~ ~override~
+
+COPY ~XiuDao/items/ds302a.itm~       ~override/ds302a.itm~
+SAY NAME2 @62302
+SAY IDENTIFIED_DESC @63302
+
+COPY ~XiuDao/items/ds302b.itm~       ~override/ds302b.itm~
+SAY NAME2 @64302
+SAY IDENTIFIED_DESC @65302
+
+COPY ~XiuDao/items/ds302c.itm~       ~override/ds302c.itm~
+SAY NAME2 @66302
+SAY IDENTIFIED_DESC @67302
+
+COPY ~XiuDao/items/ds302d.itm~       ~override/ds302d.itm~
+SAY NAME2 @68302
+SAY IDENTIFIED_DESC @69302
+
+COPY ~XiuDao/eff~ ~override~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
+

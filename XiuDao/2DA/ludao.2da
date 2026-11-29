@@ -1,0 +1,25 @@
+2DA V1.0
+*
+           ABILITY     ICON       STRREF     MIN_LEV    MAX_LEVEL  NUM_ALLOWED PREREQUISITE EXCLUDED_BY ALIGNMENT_RESTRICT 
+1          AP_daos90   *          *          1          99         1          *           *          *          
+2          GA_spin#05d *          *          1          99         2          AP_daos90   *          *          
+3          GA_spin#06d *          *          1          99         1          GA_spin#05d *          *          
+4          AP_daos91   *          *          1          99         3          AP_daos90   *          *          
+6          GA_daos92   *          *          1          99         1          AP_daos90   *          *          
+5          AP_daos93   *          *          1          99         1          AP_daos90   *          *          
+9          AP_daos94   *          *          1          99         9          GA_daos92   *          *          
+4          AP_daos95   *          *          1          99         1          GA_daos92   *          *          
+4          AP_daos96   *          *          1          99         1          AP_daos95   *          *          
+4          AP_daos97   *          *          1          99         1          AP_daos96   *          *          
+13         *           *          *          *          *          *          *           *          *          
+14         *           *          *          *          *          *          *           *          *          
+15         *           *          *          *          *          *          *           *          *          
+16         *           *          *          *          *          *          *           *          *          
+17         *           *          *          *          *          *          *           *          *          
+18         *           *          *          *          *          *          *           *          *          
+19         *           *          *          *          *          *          *           *          *          
+20         *           *          *          *          *          *          *           *          *          
+21         *           *          *          *          *          *          *           *          *          
+22         *           *          *          *          *          *          *           *          *          
+23         *           *          *          *          *          *          *           *          *          
+24         *           *          *          *          *          *          *           *          *          
